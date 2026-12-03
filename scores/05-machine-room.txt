@@ -1,0 +1,24 @@
+# four machine effects in a chain, in A minor at 120 BPM: ground hum, a resonating cabinet, glitches, a shepard climb
+tempo 120 0.25
+key A minor
+set detune 0.08
+set dly_level 0.25
+fx 1 hum on 0.5
+fx 2 reson on 0.6
+fx 3 glitch on 0.5
+fx 4 shepard on 0.5
+play A2 110 0.18 0.07
+play C3 90 0.18 0.07
+play E3 90 0.18 0.07
+play A3 110 0.18 0.07
+play G3 90 0.18 0.07
+play E3 90 0.18 0.07
+play D3 110 0.18 0.07
+play C3 90 0.18 0.07
+fx 3 glitch on 0.5 1
+play A2 120 0.18 0.07
+play C3 90 0.18 0.07
+play E3 90 0.18 0.07
+play A3 120 0.18 0.07
+fx 3 glitch on 0.5
+wait 3

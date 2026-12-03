@@ -1,0 +1,14 @@
+# the space delay: short notes, then the time turned while the echoes ring: they bend
+set dly_level 0.7
+set dly_fb 0.7
+set dly_time 0.35
+set cutoff 0.5
+set peak 0.5
+play A3 110 0.08 0.4
+play C4 90 0.08 0.4
+play E4 100 0.08 0.4
+ramp dly_time 0.8 2.5
+wait 2.5
+ramp dly_time 0.2 1.5
+wait 1.5
+wait 2

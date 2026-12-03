@@ -1,0 +1,15 @@
+# the filter: the cutoff swept, then the peak up until it screams on its own
+set dly_level 0
+set env 0
+set cutoff 0.2
+note C2 100
+ramp cutoff 0.85 2
+wait 2
+ramp peak 1 1.5
+wait 1.5
+ramp cutoff 0.3 3
+wait 3
+ramp cutoff 0.7 2
+wait 2
+off
+wait 1

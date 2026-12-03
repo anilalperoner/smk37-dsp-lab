@@ -1,0 +1,16 @@
+# A score to start from: copy it, change it, run   build/smk37-lab scores/00-start-here.txt
+# Every line is one command; # starts a comment. The full list: SCORES.md
+set wave saw          # saw, sqr or both
+set cutoff 0.5        # 0..1
+set peak 0.4          # 0..1 (near 1: it rings on its own)
+set dly_level 0.3     # the space delay: level, time, feedback, each 0..1
+set dly_time 0.4
+set dly_fb 0.45
+play A2 100 0.3 0.1   # note (name or MIDI number), velocity, seconds held, seconds after
+play C3 100 0.3 0.1
+play E3 100 0.6 0.2
+ramp cutoff 0.9 1.5   # move a parameter to a value over the next 1.5 s
+note A2 120           # hold a note ...
+wait 1.5              # ... while time passes (and the ramp moves)
+off
+wait 1.5              # let the echoes ring out

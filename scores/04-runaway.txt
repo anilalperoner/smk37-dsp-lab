@@ -1,0 +1,15 @@
+# feedback to the edge and past it: the delay sings by itself; FREEZE holds what it has
+set dly_level 0.8
+set dly_time 0.5
+set dly_fb 0.6
+play E3 120 0.1 0.5
+ramp dly_fb 1 3
+wait 3
+set fb_max 1
+wait 2
+set fb_max 0
+set freeze 1
+wait 2
+set freeze 0
+ramp dly_fb 0.3 2
+wait 3

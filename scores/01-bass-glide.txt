@@ -1,0 +1,22 @@
+# a bass line: saw, glide, the filter envelope opening on the accents
+set glide 0.25
+set env 0.6
+set peak 0.55
+set cutoff 0.35
+play C2 120 0.16 0.06
+play C2 70 0.16 0.06
+play C3 70 0.16 0.06
+play C2 120 0.16 0.06
+play Eb2 70 0.16 0.06
+play C2 70 0.16 0.06
+play G2 120 0.16 0.06
+play F2 70 0.16 0.06
+play C2 120 0.16 0.06
+play C2 70 0.16 0.06
+play C3 70 0.16 0.06
+play C2 120 0.16 0.06
+play Eb2 70 0.16 0.06
+play C2 70 0.16 0.06
+play G2 120 0.16 0.06
+play F2 70 0.16 0.06
+wait 1.5
